@@ -170,7 +170,7 @@ const TeamAddingPage = ({ onStart }: Props) => {
         Teams Added: <span className="font-semibold">{teams.length}</span> / {MAX_TEAMS}
       </p>
 
-      {/* Team list */}
+      {/* Team list          */}
       {teams.length > 0 && (
         <>
           <div className="mb-5 border  p-3 max-h-48 overflow-y-auto bg-gray-50">
